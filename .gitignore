@@ -1,0 +1,6 @@
+.DS_Store
+.env
+node_modules/
+reports/daily/
+!reports/daily/.gitkeep
+reports/runtime/

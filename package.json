@@ -1,0 +1,26 @@
+{
+  "name": "daily-market-intelligence-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered daily market intelligence agent for retail investors.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types scheduler/startAppService.ts",
+    "start:bot": "node --experimental-strip-types scripts/runTelegramBot.ts",
+    "generate:report": "node --experimental-strip-types scripts/generateReport.ts",
+    "ask:report": "node --experimental-strip-types scripts/askReport.ts",
+    "telegram:bot": "node --experimental-strip-types scripts/runTelegramBot.ts",
+    "send:telegram:report": "node --experimental-strip-types scripts/sendLatestReportToTelegram.ts",
+    "telegram:updates": "node --experimental-strip-types scripts/getTelegramUpdates.ts",
+    "test:telegram": "node --experimental-strip-types scripts/testTelegram.ts",
+    "schedule:daily": "node --experimental-strip-types scheduler/runDaily.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3"
+  }
+}
